@@ -40,3 +40,5 @@ Setiap postingan baru wajib naik level kualitasnya, cari inovasi seluas-luasnya 
 - Lambang Dayita dan tulisan Dayita hanya muncul di slide awal.
 - Logo D asli jangan digambar ulang, tanpa background, sesuaikan tema.
 - Mau yang terbaik, bukan cepat.
+
+- Judul postingan lebih akademis dan bahasanya keren.
